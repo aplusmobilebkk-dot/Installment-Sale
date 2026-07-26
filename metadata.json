@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Phone Installment Sales App",
+  "description": "Phone installment sales \u0026 inventory tracker with 3 \u0026 6 month payment plans, staff management, offline support, Google Sheet sync, and dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
